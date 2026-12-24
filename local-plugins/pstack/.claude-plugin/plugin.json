@@ -1,0 +1,6 @@
+{
+  "name": "pstack",
+  "version": "0.15.51",
+  "description": "Port of cursor/plugins pstack (MIT, Lauren Tan): rigorous agent workflows, principles, and unslop skills.",
+  "license": "MIT"
+}
